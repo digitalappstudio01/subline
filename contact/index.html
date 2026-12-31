@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – SubLine</title>
+  <meta name="description" content="Send a message to SubLine.">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css?v=1">
+</head>
+<body>
+<main>
+  <nav aria-label="Site"><a href="../">SubLine</a><a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms of Use</a></nav>
+  <h1>Contact us</h1>
+  <p class="lead">Questions about SubLine, your subscription or your privacy? Write your message here and we’ll reply by email.</p>
+
+  <!-- No form service: Send opens the visitor's email app with the message filled in, addressed to zeebrothpk@icloud.com. -->
+  <form class="contact" id="contact" action="mailto:zeebrothpk@icloud.com" method="post" enctype="text/plain">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" autocomplete="name" required maxlength="100">
+
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required maxlength="200">
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="7" required maxlength="1500"></textarea>
+
+    <button type="submit">Send message</button>
+  </form>
+
+  <dialog class="popup" id="ready" aria-labelledby="ready-title">
+    <h2 id="ready-title">Your email is ready</h2>
+    <p>Your email app has opened with your message to zeebrothpk@icloud.com. Press Send there to deliver it.</p>
+    <form method="dialog"><button>OK</button></form>
+  </dialog>
+
+  <p class="note">Send opens your email app with your message ready to go. Press Send there to deliver it. You can also write directly to <a href="mailto:zeebrothpk@icloud.com">zeebrothpk@icloud.com</a>.</p>
+
+  <footer><span>© 2026 SubLine</span><a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms of Use</a></footer>
+</main>
+<script>
+  // Builds the email from the form, so it opens tidy in any email app.
+  const form = document.getElementById("contact");
+  const ready = document.getElementById("ready");
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const name = form.name.value.trim();
+    const email = form.email.value.trim();
+    const message = form.message.value.trim();
+    const subject = `SubLine: message from ${name}`;
+    const body = `${message}\n\n${name}\n${email}`;
+    window.location.href = `mailto:zeebrothpk@icloud.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    // The page can't see whether the email was sent, so the popup says what to do next rather than claiming it went.
+    ready.showModal();
+  });
+</script>
+</body>
+</html>

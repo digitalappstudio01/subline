@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SubLine – captions for real life</title>
+  <meta name="description" content="SubLine shows what people say as live captions, in your language, while they say it. For calls, videos, podcasts and conversations on iPhone and Mac.">
+  <meta property="og:title" content="SubLine – captions for real life">
+  <meta property="og:description" content="Live captions and translation for calls, videos and conversations, on iPhone and Mac.">
+  <meta property="og:image" content="https://digitalappstudio01.github.io/subline/icon.png">
+  <meta name="theme-color" content="#f4eff2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#140a10" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body class="home">
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="44" height="44">SubLine</a>
+    <nav aria-label="Site"><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav>
+  </header>
+
+  <main>
+    <section class="stage show" id="show" aria-labelledby="pitch">
+      <h1 id="pitch">Captions for real life</h1>
+      <p class="lead">See what people say, in your language, while they say it. In a call, a video, a podcast or across the table.</p>
+      <div class="wave" id="wave" aria-hidden="true"></div>
+      <div class="captions" id="captions">
+        <p class="said"><span id="said" lang="es">El pulpo tiene tres corazones y la sangre azul.</span></p>
+        <p class="meant"><span id="meant">An octopus has three hearts and blue blood.</span></p>
+      </div>
+      <p class="quiet" id="aloud" aria-live="polite"></p>
+      <div class="voices" id="voices" role="group" aria-label="Hear another language" hidden>
+        <button type="button" data-voice="es" aria-pressed="true"><b aria-hidden="true">ñ</b>Spanish</button>
+        <button type="button" data-voice="it" aria-pressed="false"><b aria-hidden="true">è</b>Italian</button>
+        <button type="button" data-voice="de" aria-pressed="false"><b aria-hidden="true">ß</b>German</button>
+        <button type="button" data-voice="ja" aria-pressed="false"><b aria-hidden="true">あ</b>Japanese</button>
+      </div>
+    </section>
+
+    <section class="sources" aria-labelledby="sources">
+      <div class="intro">
+        <h2 id="sources">If you can hear it,<br>you can read it</h2>
+        <p>Choose what SubLine should listen to, pick the languages and press Start.</p>
+      </div>
+      <dl>
+        <div><dt>Calls, videos and podcasts on your Mac</dt><dd>Caption everything your Mac plays, or only one app. In a call, both sides are written down, and the captions stay on top of your other windows.</dd></div>
+        <div><dt>People around you</dt><dd>Put your iPhone or Mac where it can hear a talk, a class or a guided tour.</dd></div>
+        <div><dt>Other apps on your iPhone</dt><dd>Share the sound of your iPhone with SubLine, and the captions follow you into the other app in a small window. A few apps, such as those with protected films, don’t share their sound.</dd></div>
+        <div><dt>Files you already have</dt><dd>Turn an audio or video file into text, and save it as subtitles.</dd></div>
+      </dl>
+    </section>
+
+    <section class="stage table" aria-labelledby="table">
+      <div class="words">
+        <h2 id="table">One iPhone, two languages</h2>
+        <p>Put your iPhone on the table and just talk. Each of you reads the other in your own language, and their half is turned around so they can read it from where they sit.</p>
+        <p>SubLine can read translations aloud too. If you’d rather not speak, type it or pick one of your saved phrases.</p>
+      </div>
+      <img class="phone" src="talk.webp" width="720" height="1565" loading="lazy" alt="A conversation in SubLine on iPhone. The lower half is in English, and the upper half is in Spanish, turned around for the person sitting opposite.">
+    </section>
+
+    <section class="later" aria-labelledby="later">
+      <div class="script">
+        <p class="name">How an octopus thinks</p>
+        <p class="when">Spanish to English, 39 seconds</p>
+        <ol>
+          <li><time datetime="PT1S">0:01</time><div><span lang="es">El pulpo tiene tres corazones y la sangre azul.</span><b>An octopus has three hearts and blue blood.</b></div></li>
+          <li><time datetime="PT11S">0:11</time><div><span lang="es">Cuando nada, ese tercer corazón se detiene.</span><b>When it swims, that third heart stops.</b></div></li>
+          <li><time datetime="PT20S">0:20</time><div><span lang="es">Cada brazo puede tomar sus propias decisiones.</span><b>Each arm can make its own decisions.</b></div></li>
+        </ol>
+      </div>
+      <div class="words">
+        <h2 id="later">Read it again later</h2>
+        <ul>
+          <li><h3>Find what was said</h3><p>Search all your transcripts, in either language.</p></li>
+          <li><h3>Get the short version</h3><p>Apple Intelligence sums it up, lists the to-dos and answers your questions about it.</p></li>
+          <li><h3>Take it with you</h3><p>Save it as text, Markdown, PDF, or SRT and VTT subtitles.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="Good to know">
+      <div><h3>On iPhone and Mac</h3><p>Your transcripts stay in sync through your own iCloud. Needs iOS&nbsp;26.4 or macOS&nbsp;26.4. Downloaded languages work offline.</p></div>
+      <div><h3>Private by design</h3><p>SubLine listens and translates on your device. No account, no ads and no tracking. Read how in the <a href="privacy/">Privacy Policy</a>.</p></div>
+      <div><h3>Free to use</h3><p>Captions in the language that is spoken have no limit, and 10 minutes of translation are free every day. SubLine Pro removes the limit and adds more files and summaries, answers to your questions, subtitle, PDF and Markdown export, and your own caption style.</p></div>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <span>© 2026 SubLine</span>
+    <a href="privacy/">Privacy Policy</a>
+    <a href="terms/">Terms of Use</a>
+    <a href="contact/">Contact</a>
+  </footer>
+</div>
+<script>
+  // Captions as the app writes them: the words come while somebody speaks, and the meaning follows a moment later.
+  const lines = {
+    es: ["Spanish", "El pulpo tiene tres corazones y la sangre azul.", "An octopus has three hearts and blue blood."],
+    it: ["Italian", "Il segreto è l’olio molto caldo: bastano due minuti.", "The secret is very hot oil: two minutes is enough."],
+    de: ["German", "Heute geht es darum, warum sich Brücken bewegen.", "Today is about why bridges move."],
+    ja: ["Japanese", "おはようございます。新しいポスターを見ましたか。", "Good morning. Have you seen the new poster?"],
+  };
+  const show = document.getElementById("show");
+  const said = document.getElementById("said");
+  const meant = document.getElementById("meant");
+  const voices = document.getElementById("voices");
+  const isStill = matchMedia("(prefers-reduced-motion: reduce)");
+  let turn = 0;
+
+  const wave = document.getElementById("wave"), half = 19;
+  for (let i = -half; i <= half; i++) {
+    const bar = wave.appendChild(document.createElement("i")), away = Math.abs(i) / half;
+    bar.style.setProperty("--away", away.toFixed(2));
+    bar.style.setProperty("--loud", ((0.35 + 0.65 * Math.abs(Math.sin(i * 1.9))) * (1 - away * 0.75)).toFixed(2));
+    bar.style.setProperty("--beat", ((i * 0.37) % 0.9 + 0.9).toFixed(2));
+  }
+
+  const wait = (time) => new Promise((done) => setTimeout(done, time));
+
+  async function speak(voice) {
+    const mine = ++turn, [, words, meaning] = lines[voice];
+    said.lang = voice;
+    if (isStill.matches) return [said.textContent, meant.textContent] = [words, meaning];
+    const heard = voice === "ja" ? words.match(/.{1,3}/gu) : words.split(/(?<= )/), read = meaning.split(/(?<= )/), late = 2;
+    said.textContent = meant.textContent = "";
+    show.classList.add("speaking");
+    for (let step = 1; step <= heard.length + late; step++) {
+      await wait(210);
+      if (mine !== turn) return;
+      said.textContent = heard.slice(0, step).join("");
+      meant.textContent = read.slice(0, Math.max(0, Math.round((step - late) / heard.length * read.length))).join("");
+      if (step === heard.length) show.classList.remove("speaking");
+    }
+  }
+
+  voices.hidden = false;
+  voices.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    for (const other of voices.children) other.setAttribute("aria-pressed", other === button);
+    document.getElementById("aloud").textContent = `${lines[button.dataset.voice][0]}, in English: ${lines[button.dataset.voice][2]}`;
+    speak(button.dataset.voice);
+  });
+  speak("es");
+</script>
+</body>
+</html>
